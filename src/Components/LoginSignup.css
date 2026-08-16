@@ -1,0 +1,89 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: hsl(122, 83%, 34%);
+  align-items: center;
+  margin: auto;
+  border-radius: 10px;
+  width: 400px;
+  height: 600px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.text {
+  font-size: 30px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.underline {
+  width: 100px;
+  height: 4px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+.inputs {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.input {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.input input {
+  border: none;
+  outline: none;
+  flex: 1;
+  margin-left: 10px;
+}
+
+.submit-btn {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.submit-btn button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.submit-btn button:first-child {
+  background-color: #4caf50;
+  color: white;
+}
+
+.forgot {
+  font-size: 14px;
+  color: white;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.forgot button {
+  background: none;
+  border: none;
+  color: #222322;
+  cursor: pointer;
+  text-decoration: underline;
+}
